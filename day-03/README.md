@@ -121,7 +121,7 @@ Because the IAM user will be able to access any service or resource and will be 
 
 The attacker could change certain settings that shouldn't be changed. For example, he could access S3 buckets that only users with administrative privileges can access, and such buckets hold very critical information, like API keys, secret credentials and various other information that is critical to the operations of the business.
 
-The attacker could also turn of logging and monitoring settings and thus be able to perform certain malicious actions which now cannot be tracked.
+The attacker could also turn off logging and monitoring settings and thus be able to perform certain malicious actions which now cannot be tracked.
 
 **7. What permissions did I actually observe on my IAM user?**
 
