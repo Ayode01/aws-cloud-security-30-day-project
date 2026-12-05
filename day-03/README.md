@@ -46,7 +46,7 @@ In the Permissions tab of the IAM user, I opened one of the policies attached to
 
 ![Fig 6: AdministratorAccess policy attached directly to the IAM user](evidence/04-user-permissions-administratoraccess.png)
 
-**Fig 6** shows the policy (AdministratorAccess) that is directly attached to the IAM user.
+**Fig 6** shows the policy (AdministratorAccess) that is directly attached to the IAM user, with no group memberships.
 
 ![Fig 7: AdministratorAccess policy summary showing 492 of 492 services](evidence/06-administratoraccess-policy-summary-492-services.png)
 
@@ -62,9 +62,9 @@ To answer these, in the Permissions tab of the selected policy I viewed the perm
 
 ![Fig 8: AdministratorAccess policy in JSON format](evidence/07-administratoraccess-policy-json.png)
 
-**Fig 8** shows the Effect, Action, and Resource sections of the policy selected.
+**Fig 8** shows the Effect, Action, and Resource sections, with no Condition attached, of the policy selected.
 
-Interpreting Fig 8, the AdministratorAccess policy allows the user to access all the AWS services and carry out any operations on them.
+Interpreting Fig 8, the AdministratorAccess policy allows the user to access all the AWS services and carry out any operations on them, howver I did not test access to any of these services.
 
 As shown in Fig 8, the "*" symbol in the Action and Resource sections indicates the user has full access to all AWS services.
 
@@ -81,7 +81,7 @@ As shown in Fig 8, the "*" symbol in the Action and Resource sections indicates 
 
 **Does this user have more permissions than necessary?**
 
-For an IAM user, it depends on what the role of the user is. It is only by knowing the role of the user that we can determine if the permissions are more than necessary. However, as this is lab work, I will need to be able to access any service, so based on that, the permissions are necessary.
+Yes, the IAM user having AdministratorAccess policy is broader than necessary. All the user needs is read access to inspect identity and access on the account
 
 **Is AdministratorAccess present?**
 
@@ -121,7 +121,7 @@ Because the IAM user will be able to access any service or resource and will be 
 
 The attacker could change certain settings that shouldn't be changed. For example, he could access S3 buckets that only users with administrative privileges can access, and such buckets hold very critical information, like API keys, secret credentials and various other information that is critical to the operations of the business.
 
-The attacker could also turn off logging and monitoring settings and thus be able to perform certain malicious actions which now cannot be tracked.
+The attacker could also turn off logging and monitoring settings which could reduce visibility of the activities done in the account.
 
 **7. What permissions did I actually observe on my IAM user?**
 
