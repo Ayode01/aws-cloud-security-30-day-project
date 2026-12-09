@@ -45,6 +45,3 @@ I learnt that setting up budgets, billing alerts, an IAM user, MFA on all users,
 
 ## Limitations
 - The baseline is based on screenshots, so it only shows each setting at the time it was captured.
-- It only covers the seven checks in the table. Anything not listed was not reviewed.
-- The "Last verified" dates are taken from the screenshot file names.
-- The account identifier in the MFA screenshot is redacted.
