@@ -8,7 +8,8 @@ A 30-day AWS cloud security project, completed one day at a time. Each day has i
 |---|---|---|
 | [Day 1](day-01/README.md) | AWS Lab Preparation | Completed|
 | [Day 2](day-02/README.md) | Root Account Security and MFA | Completed |
-| [Day 3](day-03/README.md) | AWS IAM Permissions and Least Privilege | Awaiting review |
+| [Day 3](day-03/README.md) | AWS IAM Permissions and Least Privilege | Completed |
+| [Day 4](day-04/README.md) | AWS lab security baseline | Awaiting review |
 
 ## Notes
 
